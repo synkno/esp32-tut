@@ -1,0 +1,28 @@
+{
+	"folders": [
+        {
+            "path": "documents"
+        },
+        {
+            "path": "esp32-pins"
+        },
+        {
+            "path": "esp32-ov2640"
+        },
+        {
+            "path": "esp32-mlx90641"
+        },
+        {
+            "path": "esp32-ussr235l"
+        },
+        {
+            "path": "esp32-magsensor"
+        },
+        {
+            "path": "esp32-now"
+        }
+    ],
+    "settings": {
+        "git.repositoryScanMaxDepth": 2
+    }
+}
